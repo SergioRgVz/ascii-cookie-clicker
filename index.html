@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASCII Cookie Clicker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <pre id="title-art">
+  ____  ___   ___  _  ___ ___    ____ _    ___ ____ _  _ ___ ____
+ / ___||_ _| / _ \| |/ / |_ _|  / ___| |  |_ _/ ___| |/ / __| ___|
+| |     | | | | | | ' /   | |  | |   | |   | | |   | ' /\__ \  _|
+| |___  | | | |_| | . \   | |  | |___| |___| | |___| . \ __/ |___
+ \____|___| \___/|_|\_\ |___|  \____|_____|___\____|_|\_\___/_____|
+      </pre>
+    </header>
+
+    <main>
+      <!-- Left Panel: Cookie -->
+      <section id="cookie-panel">
+        <div id="cookie-counter">
+          <span id="cookie-count">0</span> cookies
+        </div>
+        <div id="cookie-rate">per second: <span id="cps">0.0</span></div>
+
+        <div id="cookie-wrapper">
+          <pre id="cookie-art" class="clickable">
+        .-------.
+      .'         `.
+     /  .  '  .  . \
+    | '  (o)   (o) '|
+    |  .   `---'  . |
+     \  ' . ___ .' /
+      `.  `-----' .'
+        `---------'
+          </pre>
+          <div id="click-feedback"></div>
+        </div>
+
+        <div id="click-hint">[  CLICK THE COOKIE  ]</div>
+      </section>
+
+      <!-- Right Panel: Upgrades & Buildings -->
+      <section id="shop-panel">
+        <div id="upgrades-section">
+          <h2>[ UPGRADES ]</h2>
+          <div id="upgrades-list"></div>
+        </div>
+        <div id="buildings-section">
+          <h2>[ BUILDINGS ]</h2>
+          <div id="buildings-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Log -->
+    <footer id="log-panel">
+      <div id="log-title">&gt; EVENT LOG</div>
+      <div id="log-entries"></div>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
